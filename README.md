@@ -1,3 +1,19 @@
+# Are consecutive triangle Ramsey number differences sublinear?
+
+## Original statement
+
+Prove or disprove that $$R(3,k+1)-R(3,k)=o(k) \qquad (k\to\infty).$$
+
+## Source or original work
+
+Rujie Zhu, Xiaodong Xu and Stanisław Radziszowski, arXiv preprint, 4 July 2015. Zhu, Xu and Radziszowski, arXiv:1507.01133v1, section 2, printed page 3, equation (5), right-hand question (HTML anchor S2.Ex6). See also Chung and Graham, Ramsey Theory problem 8, second conjecture, and Bloom, Erdős Problems 544, second question.
+
+## Definitions and assumptions
+
+Let $k$ run through the positive integers. The two-colour Ramsey number $R(3,k)$ is the least integer $N$ such that every red–blue edge colouring of the complete graph $K_N$ contains a red triangle or a blue clique on $k$ vertices. Equivalently, every simple graph on $N$ vertices contains a triangle or an independent set of size $k$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
