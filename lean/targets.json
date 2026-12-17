@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-095824-1A99-SublinearConsecutiveTriangleRamseyNumberDifferences",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "34661a62d763c242934f919e9c59e20d5e46bd2c8ea691d6a563197e6331b15c",
+      "source": {
+        "revision": "9524a996c28e39e8106ce648e91a4aaab2861bba",
+        "path": "README.md",
+        "sha256": "d2b94564d582ea65b253a8023b101cf33134f88de701520a26bac8cf6204ded9",
+        "authors": [
+          "Paul Erdős",
+          "Vera T. Sós"
+        ],
+        "locator": "Zhu, Xu and Radziszowski, arXiv:1507.01133v1, section 2, printed page 3, equation (5), right-hand question (HTML anchor S2.Ex6).",
+        "prior_credit": "The 2015 preprint by Rujie Zhu, Xiaodong Xu and Stanisław Radziszowski attributes the exact sublinear question to Paul Erdős and Vera T. Sós under the heading Erdős-Sós 1980. The first-proposal year is unverified. The 1981 equation concerns a separate square-root-scale conjecture. The original text of page 339 of the cited 1993 paper is unavailable in the inspected material."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove or disprove that $$R(3,k+1)-R(3,k)=o(k) \\qquad (k\\to\\infty).$$",
+          "title": "Are consecutive triangle Ramsey number differences sublinear?",
+          "value": "The closed Lean proposition fixes the linear normalization of the consecutive triangle Ramsey number gap. It gives proofs and disproofs a common target with an explicit two-colour Ramsey threshold and a natural-number index tending to infinity."
+        },
+        "zh": {
+          "statement": "证明或否证 $$R(3,k+1)-R(3,k)=o(k) \\qquad (k\\to\\infty).$$",
+          "title": "相邻三角拉姆齐数之差是否为次线性？",
+          "value": "闭合 Lean 命题固定了相邻三角拉姆齐数之差的线性归一化，明确给出二色拉姆齐数的最小阶定义和趋于无穷的自然数下标，供证明或否证使用。"
+        }
+      }
+    }
+  }
 }
